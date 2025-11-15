@@ -44,7 +44,7 @@
     "@rushstack/eslint-config": "^3.0.0",
     "@types/node": "16.x",
     "@types/vscode": "^1.70.0",
-    "eslint": "^7.27.0",
+    "eslint": "^9.39.1",
     "prettier": "^2.7.1",
     "typescript": "^4.3.2"
   },
